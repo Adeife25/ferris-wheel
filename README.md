@@ -1,7 +1,4 @@
-ChatGPT said:
-Here's a clean and beginner-friendly README.md for your Ferris Wheel project:
-
-🎡 Ferris Wheel
+Ferris Wheel
 This is a simple web project that visually represents a ferris wheel using basic HTML and CSS. Created as part of my responsive web design practice.
 
 📖 Project Description
@@ -29,5 +26,4 @@ Enhancing creativity through visual styling
 
 🚀 Live Preview
 👉 Click here to view Ferris Wheel
-(Replace yourusername with your actual GitHub username)
-
+https://adeife25.github.io/ferris-wheel/
